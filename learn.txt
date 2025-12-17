@@ -1,2 +1,2 @@
-git is great
+git is great and easy
 git is a free software
